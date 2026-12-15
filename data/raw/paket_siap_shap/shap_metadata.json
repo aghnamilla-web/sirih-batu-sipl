@@ -1,0 +1,19 @@
+{
+    "target": "Kesesuaian_Lokasi_Taman_PresenceOnly",
+    "feature_names": [
+        "NDVI",
+        "Elevasi",
+        "PD",
+        "Slope",
+        "RD",
+        "LC_Tree",
+        "LC_Crops",
+        "LC_Built_Area",
+        "LC_Bare_Ground",
+        "LC_Rangeland"
+    ],
+    "n_continuous_features": 5,
+    "window_size": 15,
+    "num_channels": 10,
+    "seed": 42
+}

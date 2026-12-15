@@ -1,0 +1,405 @@
+{
+  "reference": {
+    "file": "x/Elevasi.tif",
+    "width": 447,
+    "height": 762,
+    "crs": "EPSG:32749",
+    "res": [
+      30.0,
+      30.0
+    ],
+    "origin": [
+      662520.0,
+      9144960.0
+    ],
+    "dtype": "float32",
+    "nodata": -3.4028234663852886e+38,
+    "count": 1
+  },
+  "expected": {
+    "width": 447,
+    "height": 762,
+    "crs": "EPSG:32749",
+    "res": 30.0,
+    "origin": [
+      662520.0,
+      9144960.0
+    ]
+  },
+  "files": [
+    {
+      "file": "model_output/CNN_Indeks_Kesesuaian_Taman.tif",
+      "width": 447,
+      "height": 762,
+      "crs": "EPSG:32749",
+      "res": [
+        30.0,
+        30.0
+      ],
+      "origin": [
+        662520.0,
+        9144960.0
+      ],
+      "dtype": "float32",
+      "nodata": -9999.0,
+      "count": 1,
+      "width_ok": true,
+      "height_ok": true,
+      "crs_ok": true,
+      "res_ok": true,
+      "offset_m": [
+        0.0,
+        0.0
+      ],
+      "offset_px": [
+        0.0,
+        0.0
+      ],
+      "max_offset_px": 0.0,
+      "stats": {
+        "valid_pixels": 212447,
+        "nan_pct": 37.6282,
+        "min": 5.2668333297982534e-17,
+        "max": 0.9997301697731018,
+        "mean": 0.22681723535060883
+      },
+      "status": "ok"
+    },
+    {
+      "file": "model_output/CNN_Kelas_Kesesuaian_Taman.tif",
+      "width": 447,
+      "height": 762,
+      "crs": "EPSG:32749",
+      "res": [
+        30.0,
+        30.0
+      ],
+      "origin": [
+        662520.0,
+        9144960.0
+      ],
+      "dtype": "uint8",
+      "nodata": 0.0,
+      "count": 1,
+      "width_ok": true,
+      "height_ok": true,
+      "crs_ok": true,
+      "res_ok": true,
+      "offset_m": [
+        0.0,
+        0.0
+      ],
+      "offset_px": [
+        0.0,
+        0.0
+      ],
+      "max_offset_px": 0.0,
+      "stats": {
+        "valid_pixels": 212447,
+        "nan_pct": 37.6282,
+        "min": 1.0,
+        "max": 4.0,
+        "mean": 1.7090145349502563
+      },
+      "status": "ok"
+    },
+    {
+      "file": "x/Elevasi.tif",
+      "width": 447,
+      "height": 762,
+      "crs": "EPSG:32749",
+      "res": [
+        30.0,
+        30.0
+      ],
+      "origin": [
+        662520.0,
+        9144960.0
+      ],
+      "dtype": "float32",
+      "nodata": -3.4028234663852886e+38,
+      "count": 1,
+      "width_ok": true,
+      "height_ok": true,
+      "crs_ok": true,
+      "res_ok": true,
+      "offset_m": [
+        0.0,
+        0.0
+      ],
+      "offset_px": [
+        0.0,
+        0.0
+      ],
+      "max_offset_px": 0.0,
+      "stats": {
+        "valid_pixels": 212619,
+        "nan_pct": 37.5777,
+        "min": 577.3297729492188,
+        "max": 3294.96044921875,
+        "mean": 1355.0068359375
+      },
+      "status": "ok"
+    },
+    {
+      "file": "x/Jarak ke Jaringan Jalan.tif",
+      "width": 447,
+      "height": 762,
+      "crs": "EPSG:32749",
+      "res": [
+        30.0,
+        30.0
+      ],
+      "origin": [
+        662520.0,
+        9144960.0
+      ],
+      "dtype": "float32",
+      "nodata": -3.4028234663852886e+38,
+      "count": 1,
+      "width_ok": true,
+      "height_ok": true,
+      "crs_ok": true,
+      "res_ok": true,
+      "offset_m": [
+        0.0,
+        0.0
+      ],
+      "offset_px": [
+        0.0,
+        0.0
+      ],
+      "max_offset_px": 0.0,
+      "stats": {
+        "valid_pixels": 212619,
+        "nan_pct": 37.5777,
+        "min": 0.0,
+        "max": 5568.21337890625,
+        "mean": 981.197509765625
+      },
+      "status": "ok"
+    },
+    {
+      "file": "x/LandCover_447x762.tif",
+      "width": 447,
+      "height": 762,
+      "crs": "EPSG:32749",
+      "res": [
+        30.0,
+        30.0
+      ],
+      "origin": [
+        662545.0999999046,
+        9144933.222656252
+      ],
+      "dtype": "uint8",
+      "nodata": 0.0,
+      "count": 1,
+      "width_ok": true,
+      "height_ok": true,
+      "crs_ok": true,
+      "res_ok": true,
+      "offset_m": [
+        25.1,
+        -26.777
+      ],
+      "offset_px": [
+        0.8367,
+        0.8926
+      ],
+      "max_offset_px": 0.8926,
+      "stats": {
+        "valid_pixels": 215725,
+        "nan_pct": 36.6658,
+        "min": 2.0,
+        "max": 11.0,
+        "mean": 4.049502849578857
+      },
+      "status": "warning"
+    },
+    {
+      "file": "x/NDVI.tif",
+      "width": 447,
+      "height": 762,
+      "crs": "EPSG:32749",
+      "res": [
+        30.0,
+        30.0
+      ],
+      "origin": [
+        662520.0,
+        9144960.0
+      ],
+      "dtype": "float32",
+      "nodata": -3.4028234663852886e+38,
+      "count": 1,
+      "width_ok": true,
+      "height_ok": true,
+      "crs_ok": true,
+      "res_ok": true,
+      "offset_m": [
+        0.0,
+        0.0
+      ],
+      "offset_px": [
+        0.0,
+        0.0
+      ],
+      "max_offset_px": 0.0,
+      "stats": {
+        "valid_pixels": 212619,
+        "nan_pct": 37.5777,
+        "min": 0.005560781341046095,
+        "max": 0.5473787188529968,
+        "mean": 0.22883744537830353
+      },
+      "status": "ok"
+    },
+    {
+      "file": "x/PD.tif",
+      "width": 447,
+      "height": 762,
+      "crs": "EPSG:32749",
+      "res": [
+        30.0,
+        30.0
+      ],
+      "origin": [
+        662520.0,
+        9144960.0
+      ],
+      "dtype": "float32",
+      "nodata": -3.4028234663852886e+38,
+      "count": 1,
+      "width_ok": true,
+      "height_ok": true,
+      "crs_ok": true,
+      "res_ok": true,
+      "offset_m": [
+        0.0,
+        0.0
+      ],
+      "offset_px": [
+        0.0,
+        0.0
+      ],
+      "max_offset_px": 0.0,
+      "stats": {
+        "valid_pixels": 215632,
+        "nan_pct": 36.6931,
+        "min": 0.0,
+        "max": 287.85546875,
+        "mean": 9.80251693725586
+      },
+      "status": "ok"
+    },
+    {
+      "file": "x/Slope.tif",
+      "width": 447,
+      "height": 762,
+      "crs": "EPSG:32749",
+      "res": [
+        30.0,
+        30.0
+      ],
+      "origin": [
+        662520.0,
+        9144960.0
+      ],
+      "dtype": "float32",
+      "nodata": -9999.0,
+      "count": 1,
+      "width_ok": true,
+      "height_ok": true,
+      "crs_ok": true,
+      "res_ok": true,
+      "offset_m": [
+        0.0,
+        0.0
+      ],
+      "offset_px": [
+        0.0,
+        0.0
+      ],
+      "max_offset_px": 0.0,
+      "stats": {
+        "valid_pixels": 212619,
+        "nan_pct": 37.5777,
+        "min": 0.0016744493041187525,
+        "max": 2.5341198444366455,
+        "mean": 0.47776976227760315
+      },
+      "status": "ok"
+    },
+    {
+      "file": "y/TamanEks.tif",
+      "width": 447,
+      "height": 762,
+      "crs": "EPSG:32749",
+      "res": [
+        30.0,
+        30.0
+      ],
+      "origin": [
+        662520.0,
+        9144960.0
+      ],
+      "dtype": "uint8",
+      "nodata": 0.0,
+      "count": 1,
+      "width_ok": true,
+      "height_ok": true,
+      "crs_ok": true,
+      "res_ok": true,
+      "offset_m": [
+        0.0,
+        0.0
+      ],
+      "offset_px": [
+        0.0,
+        0.0
+      ],
+      "max_offset_px": 0.0,
+      "stats": {
+        "valid_pixels": 1057,
+        "nan_pct": 99.6897,
+        "min": 1.0,
+        "max": 1.0,
+        "mean": 1.0
+      },
+      "status": "ok"
+    }
+  ],
+  "warnings": [
+    "x/LandCover_447x762.tif: origin offset [25.1, -26.777] m (< 1 pixel) — alignment policy applied"
+  ],
+  "errors": [],
+  "policies": {
+    "landcover": {
+      "file": "x/LandCover_447x762.tif",
+      "policy": "geo-aligned",
+      "offset_m": {
+        "x": 25.1,
+        "y": 26.8
+      },
+      "offset_m_exact": [
+        25.1,
+        -26.777
+      ],
+      "offset_px": [
+        0.8367,
+        0.8926
+      ],
+      "prd_offset_m": {
+        "x": 25.1,
+        "y": 26.8
+      },
+      "geo_aligned_equivalent_shift_px": {
+        "rows": 1,
+        "cols": 1
+      },
+      "decision": "geo-aligned: nearest resample onto the reference grid (equivalent to a +1 row, +1 col shift). PRD A1/R-01 assumed index-aligned; the training tensors in shap_input_tensors.npz match the geo-aligned grid 100 % and the study mask equals the CNN_Indeks valid mask (decision 2026-12-15)."
+    }
+  },
+  "status": "warning"
+}

@@ -1,0 +1,205 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    overflow-x: clip;
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    background: var(--color-surface-canvas);
+    color: var(--color-text-primary);
+    font-family: var(--font-body);
+    font-size: var(--text-base);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-heading);
+    color: var(--color-text-primary);
+    letter-spacing: -0.01em;
+    line-height: 1.25;
+    overflow-wrap: break-word;
+    min-width: 0;
+    margin: 0;
+    text-wrap: balance;
+  }
+
+  p {
+    margin: 0;
+    text-wrap: pretty;
+  }
+
+  ::selection {
+    background: var(--color-primary-tint);
+    color: var(--color-text-primary);
+  }
+
+  /* Floor 6: every interactive element shows focus at once, never animated. */
+  :focus-visible {
+    outline: 2px solid var(--color-focus);
+    outline-offset: 2px;
+    transition: none;
+  }
+  .on-dark :focus-visible,
+  .on-dark:focus-visible {
+    outline-color: var(--color-focus-on-dark);
+  }
+}
+
+@layer components {
+  /* Numbers: always mono and aligned (PRD 3.1 rule 2). */
+  .num {
+    font-family: var(--font-mono);
+    font-weight: 500;
+    font-variant-numeric: tabular-nums;
+    font-feature-settings: "tnum" 1, "zero" 0;
+  }
+
+  /* Map markers (IN-01, IN-11, EC-03): the inspected point and the pinned points. */
+  .sb-marker {
+    box-sizing: content-box;
+    width: 10px;
+    height: 10px;
+    border-radius: 9999px;
+    background: var(--marker-fill);
+    border: 2px solid var(--marker-ring);
+    box-shadow: var(--shadow-float);
+    pointer-events: none;
+  }
+  .sb-marker--nodata {
+    background: var(--color-text-tertiary);
+  }
+  .sb-pin {
+    box-sizing: border-box;
+    width: 20px;
+    height: 20px;
+    border-radius: 9999px;
+    background: var(--marker-fill);
+    border: 2px solid var(--marker-ring);
+    color: var(--marker-ring);
+    font: 600 11px/16px var(--font-mono);
+    text-align: center;
+    box-shadow: var(--shadow-float);
+    pointer-events: none;
+  }
+
+  .page-container {
+    width: 100%;
+    max-width: var(--page-max-w);
+    margin-inline: auto;
+    padding-inline: 24px;
+  }
+  @media (min-width: 1024px) {
+    .page-container {
+      padding-inline: 32px;
+    }
+  }
+
+  /* Slider (components/Slider.tsx): 4 px track, filled to --range-fill in forest green; 16 px thumb. */
+  .range {
+    -webkit-appearance: none;
+    appearance: none;
+    display: block;
+    width: 100%;
+    height: 24px;
+    margin: 0;
+    background: transparent;
+    cursor: pointer;
+  }
+  .range:disabled {
+    cursor: not-allowed;
+  }
+  .range::-webkit-slider-runnable-track {
+    height: 4px;
+    border-radius: var(--radius-sm);
+    background: linear-gradient(to right, var(--color-primary) var(--range-fill, 0%), var(--color-border) var(--range-fill, 0%));
+  }
+  .range::-moz-range-track {
+    height: 4px;
+    border-radius: var(--radius-sm);
+    background: var(--color-border);
+  }
+  .range::-moz-range-progress {
+    height: 4px;
+    border-radius: var(--radius-sm);
+    background: var(--color-primary);
+  }
+  .range::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 16px;
+    height: 16px;
+    margin-top: -6px;
+    border-radius: 50%;
+    border: 2px solid var(--color-primary);
+    background: var(--color-surface-card);
+    box-shadow: var(--shadow-float);
+    transition: transform var(--dur-micro) var(--ease-out);
+  }
+  .range::-moz-range-thumb {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    border: 2px solid var(--color-primary);
+    background: var(--color-surface-card);
+    box-shadow: var(--shadow-float);
+  }
+  .range:not(:disabled):hover::-webkit-slider-thumb {
+    transform: scale(1.12);
+  }
+  .range:not(:disabled):active::-webkit-slider-thumb {
+    transform: scale(0.94);
+  }
+  .range:focus-visible {
+    outline: none;
+  }
+  .range:focus-visible::-webkit-slider-thumb {
+    outline: 2px solid var(--color-focus);
+    outline-offset: 2px;
+  }
+  .range:focus-visible::-moz-range-thumb {
+    outline: 2px solid var(--color-focus);
+    outline-offset: 2px;
+  }
+
+  .skeleton-shine {
+    background: var(--color-surface-sunken);
+    animation: skeleton-breathe 1.6s var(--ease-out) infinite alternate;
+  }
+}
+
+@keyframes skeleton-breathe {
+  from { opacity: 1; }
+  to { opacity: 0.55; }
+}
+
+@keyframes toast-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Floor 7: every animation has a reduced-motion fallback. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 1ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 1ms !important;
+  }
+}

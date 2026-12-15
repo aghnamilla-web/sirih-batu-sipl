@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-labelledby="title-icon-dark">
+  <title id="title-icon-dark">SIRIH-BATU App Icon (Dark Mode)</title>
+  
+  <g fill="#E2E8F0">
+    <rect x="4" y="4" width="16" height="16" rx="2" />
+    <rect x="4" y="24" width="16" height="16" rx="2" />
+    <rect x="24" y="24" width="16" height="16" rx="2" />
+    <rect x="4" y="44" width="16" height="16" rx="2" />
+    <rect x="24" y="44" width="16" height="16" rx="2" />
+    <rect x="44" y="44" width="16" height="16" rx="2" />
+  </g>
+  
+  <path fill="#4ADE80" d="M 24 16 C 24 6, 36 4, 60 4 C 60 28, 58 40, 48 40 C 44 40, 44 30, 44 24 L 52 16 C 53.1 14.9, 53.1 13.1, 52 12 C 50.9 10.9, 49.1 10.9, 48 12 L 40 20 C 34 20, 24 20, 24 16 Z" />
+</svg>

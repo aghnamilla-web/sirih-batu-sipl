@@ -1,0 +1,38 @@
+[project]
+name = "sirih-batu-backend"
+version = "1.0.0"
+description = "SIRIH-BATU API: raster tiles, pixel inspection (precomputed SHAP lookup), statistics, model card"
+requires-python = ">=3.11,<3.13"
+# Rule G-4: no TensorFlow here. SHAP values are precomputed by the pipeline.
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.30",
+    "pydantic>=2.7",
+    "pydantic-settings>=2.3",
+    "numpy>=1.26",
+    "rasterio>=1.4",
+    "rio-tiler>=7.0",
+    "pyproj>=3.6",
+    "shapely>=2.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "httpx",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["app*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = [
+    "ignore::DeprecationWarning",
+    "ignore::PendingDeprecationWarning",
+    "ignore::rasterio.errors.NotGeoreferencedWarning",
+]

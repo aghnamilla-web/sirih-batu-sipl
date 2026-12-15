@@ -1,0 +1,42 @@
+﻿[
+    {
+        "page":  "/",
+        "performance":  99,
+        "accessibility":  100,
+        "best_practices":  100,
+        "seo":  100,
+        "lcp":  "0.9 s",
+        "cls":  "0",
+        "tbt":  "0 ms"
+    },
+    {
+        "page":  "/peta",
+        "performance":  91,
+        "accessibility":  100,
+        "best_practices":  100,
+        "seo":  100,
+        "lcp":  "1.8 s",
+        "cls":  "0",
+        "tbt":  "90 ms"
+    },
+    {
+        "page":  "/dashboard",
+        "performance":  99,
+        "accessibility":  100,
+        "best_practices":  100,
+        "seo":  100,
+        "lcp":  "1.0 s",
+        "cls":  "0",
+        "tbt":  "0 ms"
+    },
+    {
+        "page":  "/metodologi",
+        "performance":  99,
+        "accessibility":  100,
+        "best_practices":  100,
+        "seo":  100,
+        "lcp":  "0.9 s",
+        "cls":  "0",
+        "tbt":  "10 ms"
+    }
+]

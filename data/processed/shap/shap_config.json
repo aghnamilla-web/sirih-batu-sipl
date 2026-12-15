@@ -1,0 +1,171 @@
+{
+  "crs": "EPSG:32749",
+  "grid": {
+    "width": 447,
+    "height": 762,
+    "res": 30.0,
+    "origin": [
+      662520.0,
+      9144960.0
+    ]
+  },
+  "base_value": 0.3025071620941162,
+  "base_value_note": "mean(model.predict(X_background)), X_background = 100 training patches",
+  "window_size": 15,
+  "feature_names": [
+    "NDVI",
+    "Elevasi",
+    "PD",
+    "Slope",
+    "RD",
+    "LC_Tree",
+    "LC_Crops",
+    "LC_Built_Area",
+    "LC_Bare_Ground",
+    "LC_Rangeland"
+  ],
+  "n_continuous": 5,
+  "band_map": {
+    "prediction": 1,
+    "shap_start": 2,
+    "window_value_start": 12
+  },
+  "band_descriptions": [
+    "prediction",
+    "shap_NDVI",
+    "shap_Elevasi",
+    "shap_PD",
+    "shap_Slope",
+    "shap_RD",
+    "shap_LC_Tree",
+    "shap_LC_Crops",
+    "shap_LC_Built_Area",
+    "shap_LC_Bare_Ground",
+    "shap_LC_Rangeland",
+    "window_mean_NDVI",
+    "window_mean_Elevasi",
+    "window_mean_PD",
+    "window_mean_Slope",
+    "window_mean_RD",
+    "window_mean_LC_Tree",
+    "window_mean_LC_Crops",
+    "window_mean_LC_Built_Area",
+    "window_mean_LC_Bare_Ground",
+    "window_mean_LC_Rangeland"
+  ],
+  "nodata": -9999.0,
+  "explainer": "shap.GradientExplainer",
+  "shap_version": "0.51.0",
+  "nsamples": 500,
+  "rseed": "42 + chunk index (chunk size 1024)",
+  "n_background": 100,
+  "stride": 1,
+  "n_valid_pixels": 212447,
+  "n_explained_pixels": 212447,
+  "complete": true,
+  "additivity_median_abs_error": 0.03936028480529785,
+  "additivity": {
+    "median_abs_error": 0.03936028480529785,
+    "p95_abs_error": 0.12732788920402527,
+    "max_abs_error": 0.6176056861877441,
+    "tolerance": 0.05,
+    "reference": "re-prediction from the rebuilt input (the input SHAP explains)",
+    "status": "pass"
+  },
+  "prediction_source": "CNN_Indeks_Kesesuaian_Taman.tif (original, fallback R-03)",
+  "prediction_gate": {
+    "tolerance": 0.0001,
+    "policy": "fallback-r03",
+    "study_mask_equals_indeks_valid_mask": true,
+    "all": {
+      "n": 212447,
+      "max": 0.491630882024765,
+      "mean": 0.0007090573781169951,
+      "median": 3.9344740798696876e-09,
+      "p95": 2.2232532501220703e-05,
+      "p99": 0.008402016945183277,
+      "frac_le_tol": 0.973136829420985
+    },
+    "interior": {
+      "n": 192771,
+      "max": 0.0006557106971740723,
+      "mean": 4.342130068835104e-06,
+      "median": 2.1245796233415604e-09,
+      "p95": 1.5723519027233124e-05,
+      "p99": 6.461590237449855e-05,
+      "frac_le_tol": 0.9936504972220925
+    },
+    "edge": {
+      "n": 19676,
+      "max": 0.491630882024765,
+      "mean": 0.007613339927047491,
+      "median": 1.983769593039142e-08,
+      "p95": 0.03919848054647446,
+      "p99": 0.17763739824295044,
+      "frac_le_tol": 0.7721589754015044
+    },
+    "interior_definition": "15x15 window contains no imputed (NaN-filled) cell",
+    "n_pixels_over_tolerance": 5707,
+    "landcover_channels_equal_training_tensors_pct": 100.0,
+    "status": "fail-fallback-r03"
+  },
+  "shap_status": "approximate where quality flag bit 4 is set",
+  "quality_flags": {
+    "file": "shap/quality_flags_32749.tif",
+    "nodata": 255,
+    "bits": {
+      "1": "tepi_wilayah: 15x15 window contains an imputed (NaN-filled) cell",
+      "2": "tepi_grid: window uses reflect padding (<= 7 px from the grid edge)",
+      "4": "prediksi_berbeda: |re-prediction - CNN_Indeks| > 1e-4 (SHAP = perkiraan)",
+      "8": "aditivitas: |sum SHAP + base - re-prediction| > 0.05"
+    },
+    "counts": {
+      "1": 19676,
+      "2": 102,
+      "4": 5707,
+      "8": 84016
+    }
+  },
+  "input_reconstruction": {
+    "landcover_policy": "geo-aligned",
+    "slope": {
+      "transform": "deg = degrees(arctan(k * value))",
+      "k": 0.5236085,
+      "k_p01_p99": [
+        0.523585,
+        0.523703
+      ],
+      "correlation_with_dem_gradient": 0.999999995,
+      "raw_range": [
+        0.0016744493041187525,
+        2.5341198444366455
+      ],
+      "degree_range": [
+        0.05023439973592758,
+        52.99671936035156
+      ]
+    },
+    "fill_values": {
+      "NDVI": 0.22883746027946472,
+      "Elevasi": 1355.0069580078125,
+      "PD": 9.80251693725586,
+      "Slope": 13.615495681762695,
+      "RD": 981.197509765625
+    },
+    "note": "see research/README.md — delivered X rasters differ from the training inputs at the study edge"
+  },
+  "lookup_cog": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "overviews": [
+      2,
+      4,
+      8
+    ],
+    "block_shape": [
+      256,
+      256
+    ]
+  }
+}

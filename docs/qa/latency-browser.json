@@ -1,0 +1,23 @@
+{
+  "measured_at": "2026-12-15T17:11:04.691Z",
+  "base": "http://localhost:8080 (vite preview of npm run build)",
+  "first_paint_10mbps": {
+    "first_class_tile_ms": 1111,
+    "last_tile_ms": 1669,
+    "network_idle_ms": 2171,
+    "budget_ms": 3000
+  },
+  "click_to_panel": {
+    "samples_ms": [
+      268,
+      225,
+      227,
+      215,
+      219,
+      229
+    ],
+    "first_click_ms": 268,
+    "max_ms": 268,
+    "budget_ms": 500
+  }
+}

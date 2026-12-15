@@ -1,0 +1,43 @@
+[project]
+name = "sirih-batu-pipeline"
+version = "1.0.0"
+description = "SIRIH-BATU offline ETL: alignment check, COG conversion, model artifacts, SHAP lookup, zonal statistics"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "numpy==2.4.6",
+    "scipy==1.17.1",
+    "rasterio==1.4.4",
+    "rio-cogeo==7.0.4",
+    "geopandas==1.2.1",
+    "shapely==2.2.0",
+    "pyproj",
+    "nbformat",
+    # Pinned: predictions must match CNN_Indeks (PRD R-03). Model saved with Keras 3.15.1.
+    "tensorflow==2.22.0",
+    "keras==3.16.0",
+    "shap==0.51.0",
+    "joblib",
+    "scikit-learn==1.9.1",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    # Phase 0 brand-asset tools (pipeline/tools/bootstrap_phase0.py)
+    "fonttools",
+    "brotli",
+    "uharfbuzz",
+    "pillow",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["config"]
+packages = ["lib"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning", "ignore::UserWarning"]

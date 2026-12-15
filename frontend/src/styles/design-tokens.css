@@ -1,0 +1,182 @@
+/* Hallmark · scope: app shell + landing (/) · shape: app screen; landing follows the PRD 4.2.1 wireframe · genre: modern-minimal · theme: SIRIH-BATU brand (PRD 3.2, preserved; no deal) · signature: the 30 m pixel cell (2px square, echo of the logo grid) · v2.0.0
+ * landing · job: explore the map · hero: Split (copy left over contour lines, isometric canvas maket of Kota Batu bleeding off the right edge, on forest green) · nav: edge-aligned, transparent over the hero · footer: colophon block on ink
+ * landing sections: Hero · Split (about + rows) · Figures (accuracy, read from /model) · Split mirrored (mini-map of real class tiles + area table) · Band (ink) · Footer
+ * copy: verbatim (PRD 4.2.1, 4.2.2, LP-06 and LP-09 strings, dashes and the attribution dots included)
+ * exception 63: Footer.tsx basemap line "© OpenFreeMap · © OpenMapTiles · Data © OpenStreetMap contributors" is the attribution LP-09 requires word for word (licence text, not meta); kept.
+ * pre-emit critique: P4 H4 E4 S4 R4 V3 · weakest: V, the order is fixed by the PRD wireframe; varied the compositions instead (rows, figures, mirrored split, band)
+ * critique: the map and the SHAP chart carry the colour; chrome stays alabaster, slate and one forest green.
+ * waive 38iii: page titles keep Plus Jakarta Sans 700, a brand rule (PRD 3.3).
+ * waive 37: four families are the brand's (PRD 3.3); Bricolage is logo and landing display only, JetBrains Mono numbers only.
+ * waive 24b: the slider thumb's -6px is the exact centring offset (16px thumb on a 4px track).
+ * answered 10: the API status mark is functional (live /health state) and always paired with its text label.
+ * answered 74, 41: the slate/alabaster values are the brand palette fixed by PRD 3.2, kept as delivered.
+ */
+
+/* frontend/src/styles/design-tokens.css
+   THE ONLY SOURCE of colour, font, radius and shadow (rule G-6).
+   Block 1 is PRD section 3.2, copied as written.
+   Block 2 adds tokens that PRD 3.5 and the shared components need; each one is derived from block 1. */
+
+:root {
+  /* ---------- UI Chrome ---------- */
+  --color-primary:          #14532D; /* Batu Forest Green — header, CTA, tab aktif, focus ring */
+  --color-primary-accent:   #4ADE80; /* Leaf Accent (logo varian gelap) — hanya di atas latar gelap */
+  --color-secondary:        #334155; /* Basalt Slate — tombol sekunder, ikon kontrol */
+  --color-surface-canvas:   #F8FAFC; /* Alabaster Mist — latar halaman, sidebar */
+  --color-surface-card:     #FFFFFF; /* Pure White — kartu SHAP, pop-up, modal */
+  --color-border:           #E2E8F0; /* Stone Hairline */
+  --color-text-primary:     #0F172A; /* Charcoal Ink */
+  --color-text-secondary:   #475569; /* Muted Slate */
+  --color-text-inverse:     #F8FAFC;
+
+  /* ---------- Kartografi: 4 kelas kesesuaian ---------- */
+  --class-1: #FEF3C7; /* Tidak Sesuai  — Pale Canopy Sand */
+  --class-2: #F59E0B; /* Kurang Sesuai — Alpine Amber */
+  --class-3: #D9480F; /* Cukup Sesuai  — Terracotta Heat */
+  --class-4: #67001F; /* Sangat Sesuai — Deep Basalt Crimson */
+  --class-1-text: #0F172A; --class-2-text: #0F172A;
+  --class-3-text: #FFFFFF; --class-4-text: #FFFFFF;
+
+  /* ---------- SHAP ---------- */
+  --shap-positive: #D73027; /* menaikkan indeks kesesuaian */
+  --shap-negative: #4575B4; /* menurunkan indeks kesesuaian */
+  --shap-base:     #94A3B8; /* garis base value */
+
+  /* ---------- Penanda klik ---------- */
+  --marker-fill: #0F172A;
+  --marker-ring: #FFFFFF;   /* ring 2 px */
+
+  /* ---------- Status ---------- */
+  --status-success: #15803D;
+  --status-warning: #B45309;
+  --status-danger:  #B91C1C;
+
+  /* ---------- Tipografi ---------- */
+  --font-logo:    "Bricolage Grotesque", system-ui, sans-serif;  /* hanya logo/hero display */
+  --font-heading: "Plus Jakarta Sans", system-ui, sans-serif;    /* 600, 700 */
+  --font-body:    "Inter", system-ui, sans-serif;                /* 400, 500, 600 */
+  --font-mono:    "JetBrains Mono", ui-monospace, monospace;     /* 500 + tabular-nums */
+
+  /* ---------- Bentuk & elevasi ---------- */
+  --radius-sm: 2px;   /* gaung grid logo */
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --shadow-panel: 0 4px 16px rgba(15, 23, 42, 0.08);
+  --shadow-float: 0 2px 6px rgba(15, 23, 42, 0.15);
+
+  /* ---------- Layout ---------- */
+  --navbar-h: 56px;
+  --sidebar-left-w: 320px;
+  --sidebar-right-w: 400px;
+}
+
+/* PRD values unchanged (#E2E8F0 / #0F172A / #FFFFFF), written as references to the tokens that hold them.
+   :root[...] outranks the light block below, which also matches :root. */
+:root[data-basemap="dark"] {
+  --map-admin-line: var(--color-border);
+  --map-label-halo: var(--color-text-primary);
+  --map-desa-line: var(--hairline-mid);   /* PRD 5.2.1: #CBD5E1 on dark */
+  --map-label-text: var(--color-border);
+  --map-swatch-ground: var(--color-ink-surface); /* legend line samples sit on the basemap's tone */
+}
+:root, [data-basemap="bright"], [data-basemap="positron"] {
+  --map-admin-line: var(--color-text-primary);
+  --map-label-halo: var(--color-surface-card);
+  --map-label-text: var(--color-text-primary);
+  --map-swatch-ground: transparent;
+}
+
+/* Landing hero maket (Hero.tsx, maket.ts): an isometric model of Kota Batu drawn on canvas.
+   Greens are shades and tints of Batu Forest Green (#14532D, hue 145), low to high;
+   the candidate cell is the Leaf Accent (only on dark, PRD 3.2). The canvas reads these at mount. */
+.hero-maket {
+  --maket-g10:      #072213; /* plinth foot */
+  --maket-g9:       #0B2F1A; /* shadows, plinth top, label text */
+  --maket-g8:       #103D23;
+  --maket-g7:       #1B5A33;
+  --maket-g6:       #2A6E44;
+  --maket-g5:       #3D8457;
+  --maket-g4:       #6BA683;
+  --maket-g3:       #A5CCB2;
+  --maket-g2:       #D4E8DA;
+  --maket-paper:    var(--color-text-inverse);
+  --maket-accent:   var(--color-primary-accent);
+  --maket-accent-hover: var(--color-primary-accent-hover);
+  --maket-accent-l: #36C06A; /* accent block, left face */
+  --maket-accent-r: #27A157; /* accent block, right face */
+  --maket-kontur:   #1A6038; /* contour lines on the hero ground */
+}
+
+/* ===================== Block 2 — additions (derived from block 1) ===================== */
+:root {
+  /* chrome */
+  --color-primary-hover:   #166534; /* PRD 3.5: primary button hover */
+  --color-primary-tint:    #F0F5F1; /* selected row / active surface: primary at ~6 % on white */
+  --color-primary-accent-hover: #86EFAC; /* accent button hover: Leaf Accent one step lighter (on dark only) */
+  --color-surface-sunken:  #F1F5F9; /* skeleton, slider track, toggle off */
+  --color-text-tertiary:   #64748B; /* third text role: meta, placeholders (4.6:1 on white) */
+  --color-focus:           var(--color-primary);           /* focus ring on light surfaces */
+  --color-focus-on-dark:   var(--color-primary-accent);    /* focus ring on primary / dark surfaces */
+  --color-scrim:           rgba(15, 23, 42, 0.6);          /* overlay on photos: PRD 3.4 rule 3, ≥ 60 % */
+
+  /* status surfaces (toast, inline notices): status hue at low strength on white */
+  --status-success-surface: #F0FDF4;
+  --status-warning-surface: #FFFBEB;
+  --status-danger-surface:  #FEF2F2;
+
+  /* Hairline figure palette (EmptyState): one stroke in four weights; the bright stroke is the brand green */
+  --hairline-plate: var(--color-surface-card);
+  --hairline-hi:    var(--color-primary);
+  --hairline-edge:  #94A3B8;
+  --hairline-mid:   #CBD5E1;
+  --hairline-lo:    var(--color-border);
+
+  /* type scale (app: ratio ~1.15, fixed, no fluid heads) */
+  --text-2xs: 11px;
+  --text-xs:  12px;
+  --text-sm:  13px;
+  --text-md:  14px;
+  --text-base: 16px;
+  --text-lg:  18px;
+  --text-xl:  24px;
+  --text-2xl: 30px;
+
+  /* landing page scale (reading pages; the app screens keep the scale above) */
+  --text-display: clamp(36px, 3.2vw + 12px, 56px); /* PRD 3.3: hero display 40–56 px, Bricolage 800 */
+  --text-section: 40px;
+  --text-title:   20px;
+  --text-lead:    clamp(17px, 0.6vw + 12px, 20px);
+  --section-gap:   128px;
+  --section-gap-l: 160px;
+  --color-ink-surface: var(--color-text-primary); /* dark band and footer surface (#0F172A) */
+  --color-text-inverse-muted: #CBD5E1;     /* secondary text on the dark surfaces (12:1 on #0F172A) */
+  --color-inverse-hover:  rgba(248, 250, 252, 0.12); /* hover wash for controls on dark surfaces */
+  --color-inverse-active: rgba(248, 250, 252, 0.2);
+  --color-inverse-line:   rgba(248, 250, 252, 0.16); /* hairline on dark surfaces */
+
+  /* cartography (PRD 5.2), the same values the pipeline writes into manifest.json render blocks;
+     tests/palette.test.ts checks the two agree. Low → high. */
+  --ramp-indeks-0: #FFFBEB; --ramp-indeks-1: var(--class-1); --ramp-indeks-2: var(--class-2);
+  --ramp-indeks-3: var(--class-3); --ramp-indeks-4: var(--class-4);
+  --taman-fill: var(--status-success); --taman-fill-dark: var(--color-primary-accent);
+  --ramp-elevasi-0: #F7F4E9; --ramp-elevasi-1: #D9C9A3; --ramp-elevasi-2: #A8875A; --ramp-elevasi-3: #6B4E2E; --ramp-elevasi-4: #3B2A1A;
+  --ramp-slope-0: #FFF7BC; --ramp-slope-1: #FEC44F; --ramp-slope-2: #EC7014; --ramp-slope-3: #993404; --ramp-slope-4: #4A1A04;
+  --ramp-ndvi-0: #8C510A; --ramp-ndvi-1: #D8B365; --ramp-ndvi-2: #F6E8C3; --ramp-ndvi-3: #5AAE61; --ramp-ndvi-4: var(--color-primary);
+  --ramp-pd-0: #F2F0F7; --ramp-pd-1: #CBC9E2; --ramp-pd-2: #9E9AC8; --ramp-pd-3: #6A51A3; --ramp-pd-4: #3F007D;
+  --ramp-rd-0: var(--color-surface-canvas); --ramp-rd-1: var(--hairline-mid); --ramp-rd-2: var(--hairline-edge);
+  --ramp-rd-3: var(--color-text-secondary); --ramp-rd-4: var(--color-text-primary);
+  --lc-1: #8FB3BF; --lc-2: #397D49; --lc-4: #9A9CB8; --lc-5: #E49635; --lc-7: #C4281B;
+  --lc-8: #A59B8F; --lc-9: #E5E7EB; --lc-10: #616161; --lc-11: #E3E2C3;
+  /* admin lines (PRD 5.2.1); --map-admin-line above switches to the dark value on the dark basemap */
+  --map-desa-line: var(--color-secondary);
+  --map-desa-hover: var(--color-primary);
+
+  /* motion: one curve, two durations */
+  --ease-out:  cubic-bezier(0.32, 0.72, 0, 1);
+  --dur-micro: 120ms;
+  --dur-short: 220ms;
+
+  /* layout */
+  --page-max-w: 1440px;
+  --control-h:  36px;
+}

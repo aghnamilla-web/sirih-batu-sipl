@@ -1,0 +1,490 @@
+{
+  "rasters": {
+    "cnn-kelas": {
+      "id": "cnn-kelas",
+      "file": "cog/cnn-kelas.tif",
+      "bytes": 25881,
+      "source": "model_output/CNN_Kelas_Kesesuaian_Taman.tif",
+      "dtype": "uint8",
+      "nodata": 0,
+      "resampling": "nearest",
+      "source_grid_stats": {
+        "valid_pixels": 212447,
+        "value_counts": {
+          "1": 149920,
+          "2": 11187,
+          "3": 14579,
+          "4": 36761
+        }
+      },
+      "bounds_4326": [
+        112.473683,
+        -7.939534,
+        112.59615,
+        -7.732364
+      ],
+      "web": {
+        "width": 448,
+        "height": 765,
+        "res_m": [
+          30.43077332056811,
+          30.43077332056811
+        ]
+      },
+      "cog": {
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "overviews": [
+          2,
+          4,
+          8
+        ],
+        "block_shape": [
+          256,
+          256
+        ]
+      }
+    },
+    "cnn-indeks": {
+      "id": "cnn-indeks",
+      "file": "cog/cnn-indeks.tif",
+      "bytes": 1033107,
+      "source": "model_output/CNN_Indeks_Kesesuaian_Taman.tif",
+      "dtype": "float32",
+      "nodata": -9999.0,
+      "resampling": "bilinear",
+      "source_grid_stats": {
+        "valid_pixels": 212447,
+        "min": 5.2668333297982534e-17,
+        "max": 0.9997301697731018,
+        "mean": 0.22681723535060883,
+        "p2": 8.041584065310304e-12,
+        "p98": 0.9867068076133727
+      },
+      "bounds_4326": [
+        112.473683,
+        -7.939534,
+        112.59615,
+        -7.732364
+      ],
+      "web": {
+        "width": 448,
+        "height": 765,
+        "res_m": [
+          30.43077332056811,
+          30.43077332056811
+        ]
+      },
+      "cog": {
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "overviews": [
+          2,
+          4,
+          8
+        ],
+        "block_shape": [
+          256,
+          256
+        ]
+      }
+    },
+    "y-taman": {
+      "id": "y-taman",
+      "file": "cog/y-taman.tif",
+      "bytes": 4705,
+      "source": "y/TamanEks.tif",
+      "dtype": "uint8",
+      "nodata": 0,
+      "resampling": "nearest",
+      "source_grid_stats": {
+        "valid_pixels": 1057,
+        "value_counts": {
+          "1": 1057
+        }
+      },
+      "bounds_4326": [
+        112.473683,
+        -7.939534,
+        112.59615,
+        -7.732364
+      ],
+      "web": {
+        "width": 448,
+        "height": 765,
+        "res_m": [
+          30.43077332056811,
+          30.43077332056811
+        ]
+      },
+      "cog": {
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "overviews": [
+          2,
+          4,
+          8
+        ],
+        "block_shape": [
+          256,
+          256
+        ]
+      }
+    },
+    "x-elevasi": {
+      "id": "x-elevasi",
+      "file": "cog/x-elevasi.tif",
+      "bytes": 867094,
+      "source": "x/Elevasi.tif",
+      "dtype": "float32",
+      "nodata": -9999.0,
+      "resampling": "bilinear",
+      "source_grid_stats": {
+        "valid_pixels": 212619,
+        "min": 577.3297729492188,
+        "max": 3294.96044921875,
+        "mean": 1355.0068359375,
+        "p2": 629.9451318359374,
+        "p98": 2755.707861328123
+      },
+      "bounds_4326": [
+        112.473683,
+        -7.939534,
+        112.59615,
+        -7.732364
+      ],
+      "web": {
+        "width": 448,
+        "height": 765,
+        "res_m": [
+          30.43077332056811,
+          30.43077332056811
+        ]
+      },
+      "cog": {
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "overviews": [
+          2,
+          4,
+          8
+        ],
+        "block_shape": [
+          256,
+          256
+        ]
+      }
+    },
+    "x-slope": {
+      "id": "x-slope",
+      "file": "cog/x-slope.tif",
+      "bytes": 1015433,
+      "source": "x/Slope.tif",
+      "dtype": "float32",
+      "nodata": -9999.0,
+      "resampling": "bilinear",
+      "source_grid_stats": {
+        "valid_pixels": 212619,
+        "min": 0.05023439973592758,
+        "max": 52.99671936035156,
+        "mean": 13.615495681762695,
+        "p2": 1.648626456260681,
+        "p98": 33.81918258666987
+      },
+      "bounds_4326": [
+        112.473683,
+        -7.939534,
+        112.59615,
+        -7.732364
+      ],
+      "web": {
+        "width": 448,
+        "height": 765,
+        "res_m": [
+          30.43077332056811,
+          30.43077332056811
+        ]
+      },
+      "cog": {
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "overviews": [
+          2,
+          4,
+          8
+        ],
+        "block_shape": [
+          256,
+          256
+        ]
+      },
+      "value_transform": {
+        "transform": "deg = degrees(arctan(k * value))",
+        "k": 0.5236085,
+        "k_p01_p99": [
+          0.523585,
+          0.523703
+        ],
+        "correlation_with_dem_gradient": 0.999999995,
+        "raw_range": [
+          0.0016744493041187525,
+          2.5341198444366455
+        ],
+        "degree_range": [
+          0.05023439973592758,
+          52.99671936035156
+        ]
+      }
+    },
+    "x-landcover": {
+      "id": "x-landcover",
+      "file": "cog/x-landcover.tif",
+      "bytes": 23738,
+      "source": "x/LandCover_447x762.tif",
+      "dtype": "uint8",
+      "nodata": 0,
+      "resampling": "nearest",
+      "source_grid_stats": {
+        "valid_pixels": 215725,
+        "value_counts": {
+          "2": 118878,
+          "5": 33804,
+          "7": 56627,
+          "8": 54,
+          "11": 6362
+        }
+      },
+      "bounds_4326": [
+        112.473683,
+        -7.939534,
+        112.59615,
+        -7.732364
+      ],
+      "web": {
+        "width": 448,
+        "height": 765,
+        "res_m": [
+          30.43077332056811,
+          30.43077332056811
+        ]
+      },
+      "cog": {
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "overviews": [
+          2,
+          4,
+          8
+        ],
+        "block_shape": [
+          256,
+          256
+        ]
+      },
+      "alignment_policy": "geo-aligned"
+    },
+    "x-ndvi": {
+      "id": "x-ndvi",
+      "file": "cog/x-ndvi.tif",
+      "bytes": 999123,
+      "source": "x/NDVI.tif",
+      "dtype": "float32",
+      "nodata": -9999.0,
+      "resampling": "bilinear",
+      "source_grid_stats": {
+        "valid_pixels": 212619,
+        "min": 0.005560781341046095,
+        "max": 0.5473787188529968,
+        "mean": 0.22883744537830353,
+        "p2": 0.022840098440647126,
+        "p98": 0.4069628357887267
+      },
+      "bounds_4326": [
+        112.473683,
+        -7.939534,
+        112.59615,
+        -7.732364
+      ],
+      "web": {
+        "width": 448,
+        "height": 765,
+        "res_m": [
+          30.43077332056811,
+          30.43077332056811
+        ]
+      },
+      "cog": {
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "overviews": [
+          2,
+          4,
+          8
+        ],
+        "block_shape": [
+          256,
+          256
+        ]
+      }
+    },
+    "x-pd": {
+      "id": "x-pd",
+      "file": "cog/x-pd.tif",
+      "bytes": 410907,
+      "source": "x/PD.tif",
+      "dtype": "float32",
+      "nodata": -9999.0,
+      "resampling": "bilinear",
+      "source_grid_stats": {
+        "valid_pixels": 215632,
+        "min": 0.0,
+        "max": 287.85546875,
+        "mean": 9.80251693725586,
+        "p2": 0.0,
+        "p98": 116.15487670898438,
+        "quantile_breaks": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          4.411530208587673,
+          287.85546875
+        ]
+      },
+      "bounds_4326": [
+        112.473683,
+        -7.939534,
+        112.59615,
+        -7.732364
+      ],
+      "web": {
+        "width": 448,
+        "height": 765,
+        "res_m": [
+          30.43077332056811,
+          30.43077332056811
+        ]
+      },
+      "cog": {
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "overviews": [
+          2,
+          4,
+          8
+        ],
+        "block_shape": [
+          256,
+          256
+        ]
+      }
+    },
+    "x-rd": {
+      "id": "x-rd",
+      "file": "cog/x-rd.tif",
+      "bytes": 932555,
+      "source": "x/Jarak ke Jaringan Jalan.tif",
+      "dtype": "float32",
+      "nodata": -9999.0,
+      "resampling": "bilinear",
+      "source_grid_stats": {
+        "valid_pixels": 212619,
+        "min": 0.0,
+        "max": 5568.21337890625,
+        "mean": 981.197509765625,
+        "p2": 0.0,
+        "p98": 3983.227294921875
+      },
+      "bounds_4326": [
+        112.473683,
+        -7.939534,
+        112.59615,
+        -7.732364
+      ],
+      "web": {
+        "width": 448,
+        "height": 765,
+        "res_m": [
+          30.43077332056811,
+          30.43077332056811
+        ]
+      },
+      "cog": {
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "overviews": [
+          2,
+          4,
+          8
+        ],
+        "block_shape": [
+          256,
+          256
+        ]
+      }
+    }
+  },
+  "vectors": {
+    "admin_kecamatan": {
+      "file": "vector/admin_kecamatan.geojson",
+      "bytes": 83593,
+      "features": 3,
+      "vertices": 3651,
+      "valid": true,
+      "simplify": "shapely.coverage_simplify (shared borders kept)",
+      "tolerance_m": 2.0,
+      "source_bytes": 259050,
+      "crs": "EPSG:4326",
+      "bounds_4326": [
+        112.474627,
+        -7.939479,
+        112.595742,
+        -7.732579
+      ]
+    },
+    "admin_desa": {
+      "file": "vector/admin_desa.geojson",
+      "bytes": 252901,
+      "features": 24,
+      "vertices": 10908,
+      "valid": true,
+      "simplify": "shapely.coverage_simplify (shared borders kept)",
+      "tolerance_m": 2.0,
+      "source_bytes": 779100,
+      "crs": "EPSG:4326",
+      "bounds_4326": [
+        112.474627,
+        -7.939479,
+        112.595742,
+        -7.732579
+      ]
+    },
+    "kota_boundary": {
+      "file": "vector/kota_boundary.geojson",
+      "bytes": 34312,
+      "features": 1,
+      "vertices": 1499,
+      "valid": true,
+      "simplify": "dissolve of simplified kecamatan",
+      "tolerance_m": 2.0,
+      "source_bytes": 259050,
+      "crs": "EPSG:4326",
+      "bounds_4326": [
+        112.474627,
+        -7.939479,
+        112.595742,
+        -7.732579
+      ]
+    }
+  },
+  "errors": []
+}

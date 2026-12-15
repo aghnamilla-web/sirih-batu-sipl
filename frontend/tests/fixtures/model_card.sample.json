@@ -1,0 +1,16 @@
+{
+  "_note": "Test fixture: only the fields the landing page reads, with the PRD LP-04 reference values. Not served to users.",
+  "model_version": "test-fixture",
+  "data_version": "test-fixture",
+  "metrics": {
+    "test": {
+      "n": 157,
+      "auc": 0.9213,
+      "accuracy": 0.828,
+      "threshold": 0.5,
+      "taman": { "recall": 0.8723, "f1": 0.7158 }
+    },
+    "baseline_random_forest": { "auc": 0.9168 },
+    "spatial_cv": { "auc_mean": 0.8279, "auc_std": 0.0812, "n_blocks_valid": 7, "n_blocks": 8 }
+  }
+}

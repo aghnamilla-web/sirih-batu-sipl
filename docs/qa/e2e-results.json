@@ -1,0 +1,3305 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "D:\\KULIAH\\SIP Lanjut\\WebGIS 1.0\\frontend\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "--project=chrome",
+      "--project=msedge",
+      "--project=firefox",
+      "--project=webkit"
+    ],
+    "configFile": "D:\\KULIAH\\SIP Lanjut\\WebGIS 1.0\\frontend\\playwright.config.ts",
+    "rootDir": "D:/KULIAH/SIP Lanjut/WebGIS 1.0/frontend/e2e",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "D:/KULIAH/SIP Lanjut/WebGIS 1.0/frontend/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chrome",
+        "name": "chrome",
+        "testDir": "D:/KULIAH/SIP Lanjut/WebGIS 1.0/frontend/e2e",
+        "testIgnore": [
+          "/perf\\.spec/"
+        ],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "D:/KULIAH/SIP Lanjut/WebGIS 1.0/frontend/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "msedge",
+        "name": "msedge",
+        "testDir": "D:/KULIAH/SIP Lanjut/WebGIS 1.0/frontend/e2e",
+        "testIgnore": [
+          "/perf\\.spec/"
+        ],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "D:/KULIAH/SIP Lanjut/WebGIS 1.0/frontend/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "D:/KULIAH/SIP Lanjut/WebGIS 1.0/frontend/e2e",
+        "testIgnore": [
+          "/perf\\.spec/"
+        ],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "D:/KULIAH/SIP Lanjut/WebGIS 1.0/frontend/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "D:/KULIAH/SIP Lanjut/WebGIS 1.0/frontend/e2e",
+        "testIgnore": [
+          "/perf\\.spec/"
+        ],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "D:/KULIAH/SIP Lanjut/WebGIS 1.0/frontend/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "perf",
+        "name": "perf",
+        "testDir": "D:/KULIAH/SIP Lanjut/WebGIS 1.0/frontend/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "/perf\\.spec/"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "D:\\KULIAH\\SIP Lanjut\\WebGIS 1.0\\frontend\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "chrome",
+        "testDir": "D:\\KULIAH\\SIP Lanjut\\WebGIS 1.0\\frontend\\e2e",
+        "snapshotDir": "D:\\KULIAH\\SIP Lanjut\\WebGIS 1.0\\frontend\\e2e",
+        "testIgnore": {},
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 60000,
+        "use": {
+          "baseURL": "http://localhost:5173",
+          "trace": "retain-on-failure",
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.8195.19 Safari/537.36",
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium",
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "channel": "chrome"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "webServer": [],
+        "__projectId": "chrome"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "D:\\KULIAH\\SIP Lanjut\\WebGIS 1.0\\frontend\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "msedge",
+        "testDir": "D:\\KULIAH\\SIP Lanjut\\WebGIS 1.0\\frontend\\e2e",
+        "snapshotDir": "D:\\KULIAH\\SIP Lanjut\\WebGIS 1.0\\frontend\\e2e",
+        "testIgnore": {},
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 60000,
+        "use": {
+          "baseURL": "http://localhost:5173",
+          "trace": "retain-on-failure",
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.8195.19 Safari/537.36 Edg/160.0.8195.19",
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium",
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "channel": "msedge"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "webServer": [],
+        "__projectId": "msedge"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "D:\\KULIAH\\SIP Lanjut\\WebGIS 1.0\\frontend\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "firefox",
+        "testDir": "D:\\KULIAH\\SIP Lanjut\\WebGIS 1.0\\frontend\\e2e",
+        "snapshotDir": "D:\\KULIAH\\SIP Lanjut\\WebGIS 1.0\\frontend\\e2e",
+        "testIgnore": {},
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 60000,
+        "use": {
+          "baseURL": "http://localhost:5173",
+          "trace": "retain-on-failure",
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0",
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "firefox",
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "webServer": [],
+        "__projectId": "firefox"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "D:\\KULIAH\\SIP Lanjut\\WebGIS 1.0\\frontend\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "webkit",
+        "testDir": "D:\\KULIAH\\SIP Lanjut\\WebGIS 1.0\\frontend\\e2e",
+        "snapshotDir": "D:\\KULIAH\\SIP Lanjut\\WebGIS 1.0\\frontend\\e2e",
+        "testIgnore": {},
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 60000,
+        "use": {
+          "baseURL": "http://localhost:5173",
+          "trace": "retain-on-failure",
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15",
+          "deviceScaleFactor": 2,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "webkit",
+          "screen": {
+            "width": 1792,
+            "height": 1120
+          }
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "webServer": [],
+        "__projectId": "webkit"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "../docs/qa/e2e-results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.66.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "a11y.spec.ts",
+      "file": "a11y.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "axe WCAG 2.1 AA: Beranda",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chrome",
+              "projectName": "chrome",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1647,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:11:13.603Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "msedge",
+              "projectName": "msedge",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1838,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:11:53.949Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 1,
+                  "error": {
+                    "message": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-CxMrFQ -juggler-pipe -silent\u001b[22m\n",
+                    "stack": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-CxMrFQ -juggler-pipe -silent\u001b[22m\n"
+                  },
+                  "errors": [
+                    {
+                      "message": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-CxMrFQ -juggler-pipe -silent\u001b[22m\n"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:12:35.170Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\KULIAH\\SIP Lanjut\\WebGIS 1.0\\frontend\\test-results\\a11y-axe-WCAG-2-1-AA-Beranda-firefox\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "D:\\KULIAH\\SIP Lanjut\\WebGIS 1.0\\frontend\\test-results\\a11y-axe-WCAG-2-1-AA-Beranda-firefox\\trace.zip"
+                    }
+                  ]
+                }
+              ],
+              "status": "unexpected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 26,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2144,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:12:44.219Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "aa3ad05f8c0e05077efb-ab01316b21ed4c22beca",
+          "file": "a11y.spec.ts",
+          "line": 24,
+          "column": 3
+        },
+        {
+          "title": "keyboard: Beranda",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chrome",
+              "projectName": "chrome",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2410,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:11:15.622Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "msedge",
+              "projectName": "msedge",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2548,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:11:56.051Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 1,
+                  "error": {
+                    "message": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-ldfi6q -juggler-pipe -silent\u001b[22m\n",
+                    "stack": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-ldfi6q -juggler-pipe -silent\u001b[22m\n"
+                  },
+                  "errors": [
+                    {
+                      "message": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-ldfi6q -juggler-pipe -silent\u001b[22m\n"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:12:35.585Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\KULIAH\\SIP Lanjut\\WebGIS 1.0\\frontend\\test-results\\a11y-keyboard-Beranda-firefox\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "D:\\KULIAH\\SIP Lanjut\\WebGIS 1.0\\frontend\\test-results\\a11y-keyboard-Beranda-firefox\\trace.zip"
+                    }
+                  ]
+                }
+              ],
+              "status": "unexpected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "webkit-tab",
+                  "description": "Tab stops without links: none"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 26,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3383,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:12:46.499Z",
+                  "annotations": [
+                    {
+                      "type": "webkit-tab",
+                      "description": "Tab stops without links: none"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "aa3ad05f8c0e05077efb-10d996448f36ffe0630b",
+          "file": "a11y.spec.ts",
+          "line": 35,
+          "column": 3
+        },
+        {
+          "title": "axe WCAG 2.1 AA: Peta",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chrome",
+              "projectName": "chrome",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1821,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:11:18.035Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "msedge",
+              "projectName": "msedge",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1757,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:11:58.602Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 1,
+                  "error": {
+                    "message": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-nup7qg -juggler-pipe -silent\u001b[22m\n",
+                    "stack": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-nup7qg -juggler-pipe -silent\u001b[22m\n"
+                  },
+                  "errors": [
+                    {
+                      "message": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-nup7qg -juggler-pipe -silent\u001b[22m\n"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:12:35.978Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\KULIAH\\SIP Lanjut\\WebGIS 1.0\\frontend\\test-results\\a11y-axe-WCAG-2-1-AA-Peta-firefox\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "D:\\KULIAH\\SIP Lanjut\\WebGIS 1.0\\frontend\\test-results\\a11y-axe-WCAG-2-1-AA-Peta-firefox\\trace.zip"
+                    }
+                  ]
+                }
+              ],
+              "status": "unexpected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 26,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3033,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:12:49.884Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "aa3ad05f8c0e05077efb-28f7b2fe9964a856ca8a",
+          "file": "a11y.spec.ts",
+          "line": 24,
+          "column": 3
+        },
+        {
+          "title": "keyboard: Peta",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chrome",
+              "projectName": "chrome",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3456,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:11:19.858Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "msedge",
+              "projectName": "msedge",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3597,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:12:00.361Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 1,
+                  "error": {
+                    "message": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-GWyHKe -juggler-pipe -silent\u001b[22m\n",
+                    "stack": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-GWyHKe -juggler-pipe -silent\u001b[22m\n"
+                  },
+                  "errors": [
+                    {
+                      "message": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-GWyHKe -juggler-pipe -silent\u001b[22m\n"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:12:36.389Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\KULIAH\\SIP Lanjut\\WebGIS 1.0\\frontend\\test-results\\a11y-keyboard-Peta-firefox\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "D:\\KULIAH\\SIP Lanjut\\WebGIS 1.0\\frontend\\test-results\\a11y-keyboard-Peta-firefox\\trace.zip"
+                    }
+                  ]
+                }
+              ],
+              "status": "unexpected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "webkit-tab",
+                  "description": "Tab stops without links: INPUT[type=text] h-9 w-full rounded-md border border-hairline bg-card pl-9 pr-3 text-[length:var(--text-md)] text-ink pl | Batas Administrasi2/2 aktif | Batas Kecamatan | INPUT[type=range] range | Batas Desa/Kelurahan | Hasil Pemodelan1/2 aktif | Kesesuaian Lokasi Taman | Indeks Probabilitas Kesesuaian | Variabel Y0/1 aktif | Sebaran Taman Eksisting | Variabel X0/6 aktif | Elevasi | Kemiringan Lereng | Tutupan Lahan | NDVI | Kepadatan Penduduk | Jarak ke Jaringan Jalan | Reset tampilan | Peta kesesuaian lokasi taman Kota Batu | Perbesar | Perkecil | Kembalikan arah ke utara | Layar penuh | Tampilkan seluruh Kota Batu | Tampilkan atribusi | Positron (terang) | Bright (berwarna) | Dark (gelap) | Legenda | Sangat Sesuai, indeks ≥ 0,75. Sorot di peta | Cukup Sesuai, indeks 0,50 – < 0,75. Sorot di peta | Kurang Sesuai, indeks 0,25 – < 0,50. Sorot di peta | Tidak Sesuai, indeks < 0,25. Sorot di peta"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 26,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 9169,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:12:52.919Z",
+                  "annotations": [
+                    {
+                      "type": "webkit-tab",
+                      "description": "Tab stops without links: INPUT[type=text] h-9 w-full rounded-md border border-hairline bg-card pl-9 pr-3 text-[length:var(--text-md)] text-ink pl | Batas Administrasi2/2 aktif | Batas Kecamatan | INPUT[type=range] range | Batas Desa/Kelurahan | Hasil Pemodelan1/2 aktif | Kesesuaian Lokasi Taman | Indeks Probabilitas Kesesuaian | Variabel Y0/1 aktif | Sebaran Taman Eksisting | Variabel X0/6 aktif | Elevasi | Kemiringan Lereng | Tutupan Lahan | NDVI | Kepadatan Penduduk | Jarak ke Jaringan Jalan | Reset tampilan | Peta kesesuaian lokasi taman Kota Batu | Perbesar | Perkecil | Kembalikan arah ke utara | Layar penuh | Tampilkan seluruh Kota Batu | Tampilkan atribusi | Positron (terang) | Bright (berwarna) | Dark (gelap) | Legenda | Sangat Sesuai, indeks ≥ 0,75. Sorot di peta | Cukup Sesuai, indeks 0,50 – < 0,75. Sorot di peta | Kurang Sesuai, indeks 0,25 – < 0,50. Sorot di peta | Tidak Sesuai, indeks < 0,25. Sorot di peta"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "aa3ad05f8c0e05077efb-b73f8f375dfd873bb068",
+          "file": "a11y.spec.ts",
+          "line": 35,
+          "column": 3
+        },
+        {
+          "title": "axe WCAG 2.1 AA: Dashboard",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chrome",
+              "projectName": "chrome",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1566,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:11:23.316Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "msedge",
+              "projectName": "msedge",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1546,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:12:03.961Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 6,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 1,
+                  "error": {
+                    "message": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-zaE0dx -juggler-pipe -silent\u001b[22m\n",
+                    "stack": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-zaE0dx -juggler-pipe -silent\u001b[22m\n"
+                  },
+                  "errors": [
+                    {
+                      "message": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-zaE0dx -juggler-pipe -silent\u001b[22m\n"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:12:36.835Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\KULIAH\\SIP Lanjut\\WebGIS 1.0\\frontend\\test-results\\a11y-axe-WCAG-2-1-AA-Dashboard-firefox\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "D:\\KULIAH\\SIP Lanjut\\WebGIS 1.0\\frontend\\test-results\\a11y-axe-WCAG-2-1-AA-Dashboard-firefox\\trace.zip"
+                    }
+                  ]
+                }
+              ],
+              "status": "unexpected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 26,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2476,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:13:02.091Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "aa3ad05f8c0e05077efb-95244ec4167e48b471eb",
+          "file": "a11y.spec.ts",
+          "line": 24,
+          "column": 3
+        },
+        {
+          "title": "keyboard: Dashboard",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chrome",
+              "projectName": "chrome",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2891,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:11:24.885Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "msedge",
+              "projectName": "msedge",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2910,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:12:05.510Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 1,
+                  "error": {
+                    "message": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-MHg3g7 -juggler-pipe -silent\u001b[22m\n",
+                    "stack": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-MHg3g7 -juggler-pipe -silent\u001b[22m\n"
+                  },
+                  "errors": [
+                    {
+                      "message": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-MHg3g7 -juggler-pipe -silent\u001b[22m\n"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:12:37.282Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\KULIAH\\SIP Lanjut\\WebGIS 1.0\\frontend\\test-results\\a11y-keyboard-Dashboard-firefox\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "D:\\KULIAH\\SIP Lanjut\\WebGIS 1.0\\frontend\\test-results\\a11y-keyboard-Dashboard-firefox\\trace.zip"
+                    }
+                  ]
+                }
+              ],
+              "status": "unexpected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "webkit-tab",
+                  "description": "Tab stops without links: Semua KecamatanKecamatan BumiajiKecamatan JunrejoKecamatan Batu | Unduh CSV | Lihat tabel | Komposisi kelas per kecamatan. Tekan panah untuk membaca tiap baris. | Histogram indeks kesesuaian. Tekan panah untuk membaca tiap selang. | Kepentingan global variabel. Tekan panah untuk membaca tiap variabel. | Desa | Kecamatan | Kandidat (ha) | Sangat Sesuai (%) | Indeks rerata | Faktor dominan"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 26,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7508,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:13:04.570Z",
+                  "annotations": [
+                    {
+                      "type": "webkit-tab",
+                      "description": "Tab stops without links: Semua KecamatanKecamatan BumiajiKecamatan JunrejoKecamatan Batu | Unduh CSV | Lihat tabel | Komposisi kelas per kecamatan. Tekan panah untuk membaca tiap baris. | Histogram indeks kesesuaian. Tekan panah untuk membaca tiap selang. | Kepentingan global variabel. Tekan panah untuk membaca tiap variabel. | Desa | Kecamatan | Kandidat (ha) | Sangat Sesuai (%) | Indeks rerata | Faktor dominan"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "aa3ad05f8c0e05077efb-7c29717b33f7f6f3c101",
+          "file": "a11y.spec.ts",
+          "line": 35,
+          "column": 3
+        },
+        {
+          "title": "axe WCAG 2.1 AA: Metodologi",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chrome",
+              "projectName": "chrome",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1549,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:11:27.779Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "msedge",
+              "projectName": "msedge",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1609,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:12:08.423Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 8,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 1,
+                  "error": {
+                    "message": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-PE8YK6 -juggler-pipe -silent\u001b[22m\n",
+                    "stack": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-PE8YK6 -juggler-pipe -silent\u001b[22m\n"
+                  },
+                  "errors": [
+                    {
+                      "message": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-PE8YK6 -juggler-pipe -silent\u001b[22m\n"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:12:37.703Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\KULIAH\\SIP Lanjut\\WebGIS 1.0\\frontend\\test-results\\a11y-axe-WCAG-2-1-AA-Metodologi-firefox\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "D:\\KULIAH\\SIP Lanjut\\WebGIS 1.0\\frontend\\test-results\\a11y-axe-WCAG-2-1-AA-Metodologi-firefox\\trace.zip"
+                    }
+                  ]
+                }
+              ],
+              "status": "unexpected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 26,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2240,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:13:12.081Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "aa3ad05f8c0e05077efb-2cf3e9a87f0f452e6dd9",
+          "file": "a11y.spec.ts",
+          "line": 24,
+          "column": 3
+        },
+        {
+          "title": "keyboard: Metodologi",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chrome",
+              "projectName": "chrome",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3169,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:11:29.331Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "msedge",
+              "projectName": "msedge",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3182,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:12:10.034Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 9,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 1,
+                  "error": {
+                    "message": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-k9hGzP -juggler-pipe -silent\u001b[22m\n",
+                    "stack": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-k9hGzP -juggler-pipe -silent\u001b[22m\n"
+                  },
+                  "errors": [
+                    {
+                      "message": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-k9hGzP -juggler-pipe -silent\u001b[22m\n"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:12:38.104Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\KULIAH\\SIP Lanjut\\WebGIS 1.0\\frontend\\test-results\\a11y-keyboard-Metodologi-firefox\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "D:\\KULIAH\\SIP Lanjut\\WebGIS 1.0\\frontend\\test-results\\a11y-keyboard-Metodologi-firefox\\trace.zip"
+                    }
+                  ]
+                }
+              ],
+              "status": "unexpected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "webkit-tab",
+                  "description": "Tab stops without links: Lihat sebagai teks | Lihat tabel | AUC per blok spasial. Gunakan tombol panah untuk membaca tiap blok. | Unduh model_card.json"
+                }
+              ],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 26,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 8304,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:13:14.323Z",
+                  "annotations": [
+                    {
+                      "type": "webkit-tab",
+                      "description": "Tab stops without links: Lihat sebagai teks | Lihat tabel | AUC per blok spasial. Gunakan tombol panah untuk membaca tiap blok. | Unduh model_card.json"
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "aa3ad05f8c0e05077efb-f40a8323cdce99efbf59",
+          "file": "a11y.spec.ts",
+          "line": 35,
+          "column": 3
+        }
+      ]
+    },
+    {
+      "title": "brand.spec.ts",
+      "file": "brand.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "LP-02 wordmark: outlined letterforms, loaded in the hero",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chrome",
+              "projectName": "chrome",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 421,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:11:32.514Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "msedge",
+              "projectName": "msedge",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 425,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:12:13.234Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 10,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 0,
+                  "error": {
+                    "message": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-4uo2ZI -juggler-pipe -silent\u001b[22m\n",
+                    "stack": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-4uo2ZI -juggler-pipe -silent\u001b[22m\n"
+                  },
+                  "errors": [
+                    {
+                      "message": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-4uo2ZI -juggler-pipe -silent\u001b[22m\n"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:12:38.464Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\KULIAH\\SIP Lanjut\\WebGIS 1.0\\frontend\\test-results\\brand-LP-02-wordmark-outlined-letterforms-loaded-in-the-hero-firefox\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "D:\\KULIAH\\SIP Lanjut\\WebGIS 1.0\\frontend\\test-results\\brand-LP-02-wordmark-outlined-letterforms-loaded-in-the-hero-firefox\\trace.zip"
+                    }
+                  ]
+                }
+              ],
+              "status": "unexpected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 26,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 668,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:13:22.649Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "7f66a5e57d790915269d-a43864e59be14eafec7b",
+          "file": "brand.spec.ts",
+          "line": 11,
+          "column": 1
+        },
+        {
+          "title": "MI-06 basemap attribution always visible (compact)",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chrome",
+              "projectName": "chrome",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1056,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:11:32.938Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "msedge",
+              "projectName": "msedge",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1081,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:12:13.661Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 11,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 0,
+                  "error": {
+                    "message": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-lQ5g9b -juggler-pipe -silent\u001b[22m\n",
+                    "stack": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-lQ5g9b -juggler-pipe -silent\u001b[22m\n"
+                  },
+                  "errors": [
+                    {
+                      "message": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-lQ5g9b -juggler-pipe -silent\u001b[22m\n"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:12:38.809Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\KULIAH\\SIP Lanjut\\WebGIS 1.0\\frontend\\test-results\\brand-MI-06-basemap-attribution-always-visible-compact--firefox\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "D:\\KULIAH\\SIP Lanjut\\WebGIS 1.0\\frontend\\test-results\\brand-MI-06-basemap-attribution-always-visible-compact--firefox\\trace.zip"
+                    }
+                  ]
+                }
+              ],
+              "status": "unexpected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 26,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1967,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:13:23.320Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "7f66a5e57d790915269d-84962fb01d0cae17d165",
+          "file": "brand.spec.ts",
+          "line": 23,
+          "column": 1
+        },
+        {
+          "title": "NF-05 without WebGL the map says so and points to the dashboard",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chrome",
+              "projectName": "chrome",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 518,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:11:33.997Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "msedge",
+              "projectName": "msedge",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 666,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:12:14.744Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 12,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 0,
+                  "error": {
+                    "message": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-ggdMrt -juggler-pipe -silent\u001b[22m\n",
+                    "stack": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-ggdMrt -juggler-pipe -silent\u001b[22m\n"
+                  },
+                  "errors": [
+                    {
+                      "message": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-ggdMrt -juggler-pipe -silent\u001b[22m\n"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:12:39.177Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\KULIAH\\SIP Lanjut\\WebGIS 1.0\\frontend\\test-results\\brand-NF-05-without-WebGL--1e428-and-points-to-the-dashboard-firefox\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "D:\\KULIAH\\SIP Lanjut\\WebGIS 1.0\\frontend\\test-results\\brand-NF-05-without-WebGL--1e428-and-points-to-the-dashboard-firefox\\trace.zip"
+                    }
+                  ]
+                }
+              ],
+              "status": "unexpected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 26,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 906,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:13:25.288Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "7f66a5e57d790915269d-6c093bb27c9e64e00ce1",
+          "file": "brand.spec.ts",
+          "line": 36,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "flows.spec.ts",
+      "file": "flows.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "Dosen penguji: audit tiga titik kontras, lalu Spatial CV di Metodologi",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chrome",
+              "projectName": "chrome",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3339,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:11:34.528Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "msedge",
+              "projectName": "msedge",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3196,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:12:15.421Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 13,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 1,
+                  "error": {
+                    "message": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-dg5Oym -juggler-pipe -silent\u001b[22m\n",
+                    "stack": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-dg5Oym -juggler-pipe -silent\u001b[22m\n"
+                  },
+                  "errors": [
+                    {
+                      "message": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-dg5Oym -juggler-pipe -silent\u001b[22m\n"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:12:39.524Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\KULIAH\\SIP Lanjut\\WebGIS 1.0\\frontend\\test-results\\flows-Dosen-penguji-audit--1ae24-lu-Spatial-CV-di-Metodologi-firefox\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "D:\\KULIAH\\SIP Lanjut\\WebGIS 1.0\\frontend\\test-results\\flows-Dosen-penguji-audit--1ae24-lu-Spatial-CV-di-Metodologi-firefox\\trace.zip"
+                    }
+                  ]
+                }
+              ],
+              "status": "unexpected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 26,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5892,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:13:26.204Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "86d6a544053f1eb9f224-7d4196267af0b2770722",
+          "file": "flows.spec.ts",
+          "line": 20,
+          "column": 1
+        },
+        {
+          "title": "Mahasiswa PWK: batas desa, bandingkan dua titik, salin angka ke CSV",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chrome",
+              "projectName": "chrome",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1662,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:11:37.869Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "msedge",
+              "projectName": "msedge",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1740,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:12:18.620Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 14,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 0,
+                  "error": {
+                    "message": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-siPvNk -juggler-pipe -silent\u001b[22m\n",
+                    "stack": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-siPvNk -juggler-pipe -silent\u001b[22m\n"
+                  },
+                  "errors": [
+                    {
+                      "message": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-siPvNk -juggler-pipe -silent\u001b[22m\n"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:12:39.881Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\KULIAH\\SIP Lanjut\\WebGIS 1.0\\frontend\\test-results\\flows-Mahasiswa-PWK-batas--647db-ua-titik-salin-angka-ke-CSV-firefox\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "D:\\KULIAH\\SIP Lanjut\\WebGIS 1.0\\frontend\\test-results\\flows-Mahasiswa-PWK-batas--647db-ua-titik-salin-angka-ke-CSV-firefox\\trace.zip"
+                    }
+                  ]
+                }
+              ],
+              "status": "unexpected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 26,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3131,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:13:32.099Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "86d6a544053f1eb9f224-ae65079db6b01365dfa8",
+          "file": "flows.spec.ts",
+          "line": 39,
+          "column": 1
+        },
+        {
+          "title": "Perencana Bappeda/DLH: peringkat desa, filter kecamatan, ekspor, buka di peta",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chrome",
+              "projectName": "chrome",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1377,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:11:39.533Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "msedge",
+              "projectName": "msedge",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1422,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:12:20.362Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 15,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 1,
+                  "error": {
+                    "message": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-foUy4l -juggler-pipe -silent\u001b[22m\n",
+                    "stack": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-foUy4l -juggler-pipe -silent\u001b[22m\n"
+                  },
+                  "errors": [
+                    {
+                      "message": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-foUy4l -juggler-pipe -silent\u001b[22m\n"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:12:40.247Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\KULIAH\\SIP Lanjut\\WebGIS 1.0\\frontend\\test-results\\flows-Perencana-Bappeda-DL-d3f6b-camatan-ekspor-buka-di-peta-firefox\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "D:\\KULIAH\\SIP Lanjut\\WebGIS 1.0\\frontend\\test-results\\flows-Perencana-Bappeda-DL-d3f6b-camatan-ekspor-buka-di-peta-firefox\\trace.zip"
+                    }
+                  ]
+                }
+              ],
+              "status": "unexpected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 26,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2457,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:13:35.231Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "86d6a544053f1eb9f224-433294cc0afad81225bc",
+          "file": "flows.spec.ts",
+          "line": 68,
+          "column": 1
+        },
+        {
+          "title": "Konsultan kawasan: klik persil, baca faktor pendorong, simpan grafik",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chrome",
+              "projectName": "chrome",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1355,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:11:40.913Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "msedge",
+              "projectName": "msedge",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1332,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:12:21.787Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 16,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 0,
+                  "error": {
+                    "message": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-PnvLog -juggler-pipe -silent\u001b[22m\n",
+                    "stack": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-PnvLog -juggler-pipe -silent\u001b[22m\n"
+                  },
+                  "errors": [
+                    {
+                      "message": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-PnvLog -juggler-pipe -silent\u001b[22m\n"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:12:40.611Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\KULIAH\\SIP Lanjut\\WebGIS 1.0\\frontend\\test-results\\flows-Konsultan-kawasan-kl-d0cd6-tor-pendorong-simpan-grafik-firefox\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "D:\\KULIAH\\SIP Lanjut\\WebGIS 1.0\\frontend\\test-results\\flows-Konsultan-kawasan-kl-d0cd6-tor-pendorong-simpan-grafik-firefox\\trace.zip"
+                    }
+                  ]
+                }
+              ],
+              "status": "unexpected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 26,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2216,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:13:37.689Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "86d6a544053f1eb9f224-f4a047695058876d7ecc",
+          "file": "flows.spec.ts",
+          "line": 90,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "map-ui.spec.ts",
+      "file": "map-ui.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "LP-07 Sekilas Hasil shows the four class areas (ha and %) from /stats?level=kota",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chrome",
+              "projectName": "chrome",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 540,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:11:42.283Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "msedge",
+              "projectName": "msedge",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 523,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:12:23.142Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 17,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 1,
+                  "error": {
+                    "message": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-cKpBx3 -juggler-pipe -silent\u001b[22m\n",
+                    "stack": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-cKpBx3 -juggler-pipe -silent\u001b[22m\n"
+                  },
+                  "errors": [
+                    {
+                      "message": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-cKpBx3 -juggler-pipe -silent\u001b[22m\n"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:12:40.972Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\KULIAH\\SIP Lanjut\\WebGIS 1.0\\frontend\\test-results\\map-ui-LP-07-Sekilas-Hasil-d70ea-a-and-from-stats-level-kota-firefox\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "D:\\KULIAH\\SIP Lanjut\\WebGIS 1.0\\frontend\\test-results\\map-ui-LP-07-Sekilas-Hasil-d70ea-a-and-from-stats-level-kota-firefox\\trace.zip"
+                    }
+                  ]
+                }
+              ],
+              "status": "unexpected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 26,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 919,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:13:39.931Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "904fa23da2528066cfcc-02db06e0b376b87b300a",
+          "file": "map-ui.spec.ts",
+          "line": 33,
+          "column": 1
+        },
+        {
+          "title": "BM-02 switching basemap keeps layers, opacity, visibility, order and position",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chrome",
+              "projectName": "chrome",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1546,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:11:42.826Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "msedge",
+              "projectName": "msedge",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1588,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:12:23.667Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 18,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 1,
+                  "error": {
+                    "message": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-tyRIDP -juggler-pipe -silent\u001b[22m\n",
+                    "stack": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-tyRIDP -juggler-pipe -silent\u001b[22m\n"
+                  },
+                  "errors": [
+                    {
+                      "message": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-tyRIDP -juggler-pipe -silent\u001b[22m\n"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:12:41.332Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\KULIAH\\SIP Lanjut\\WebGIS 1.0\\frontend\\test-results\\map-ui-BM-02-switching-bas-557bc-sibility-order-and-position-firefox\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "D:\\KULIAH\\SIP Lanjut\\WebGIS 1.0\\frontend\\test-results\\map-ui-BM-02-switching-bas-557bc-sibility-order-and-position-firefox\\trace.zip"
+                    }
+                  ]
+                }
+              ],
+              "status": "unexpected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 26,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3125,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:13:40.852Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "904fa23da2528066cfcc-18d7672ed70ceac3995a",
+          "file": "map-ui.spec.ts",
+          "line": 44,
+          "column": 1
+        },
+        {
+          "title": "BM-05 thematic rasters sit below the basemap's first label layer",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chrome",
+              "projectName": "chrome",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1000,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:11:44.373Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "msedge",
+              "projectName": "msedge",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1025,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:12:25.256Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 19,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 0,
+                  "error": {
+                    "message": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-lL2BVL -juggler-pipe -silent\u001b[22m\n",
+                    "stack": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-lL2BVL -juggler-pipe -silent\u001b[22m\n"
+                  },
+                  "errors": [
+                    {
+                      "message": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-lL2BVL -juggler-pipe -silent\u001b[22m\n"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:12:41.691Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\KULIAH\\SIP Lanjut\\WebGIS 1.0\\frontend\\test-results\\map-ui-BM-05-thematic-rast-6f67c-basemap-s-first-label-layer-firefox\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "D:\\KULIAH\\SIP Lanjut\\WebGIS 1.0\\frontend\\test-results\\map-ui-BM-05-thematic-rast-6f67c-basemap-s-first-label-layer-firefox\\trace.zip"
+                    }
+                  ]
+                }
+              ],
+              "status": "unexpected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 26,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1768,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:13:43.979Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "904fa23da2528066cfcc-d68853fd53d3b4e86239",
+          "file": "map-ui.spec.ts",
+          "line": 61,
+          "column": 1
+        },
+        {
+          "title": "LY-02 each layer has a switch and a 0-100 % opacity slider in 5 % steps, applied to the map",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chrome",
+              "projectName": "chrome",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1409,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:11:45.376Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "msedge",
+              "projectName": "msedge",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1392,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:12:26.284Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 20,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 1,
+                  "error": {
+                    "message": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-OKNlJr -juggler-pipe -silent\u001b[22m\n",
+                    "stack": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-OKNlJr -juggler-pipe -silent\u001b[22m\n"
+                  },
+                  "errors": [
+                    {
+                      "message": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-OKNlJr -juggler-pipe -silent\u001b[22m\n"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:12:42.058Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\KULIAH\\SIP Lanjut\\WebGIS 1.0\\frontend\\test-results\\map-ui-LY-02-each-layer-ha-23601--5-steps-applied-to-the-map-firefox\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "D:\\KULIAH\\SIP Lanjut\\WebGIS 1.0\\frontend\\test-results\\map-ui-LY-02-each-layer-ha-23601--5-steps-applied-to-the-map-firefox\\trace.zip"
+                    }
+                  ]
+                }
+              ],
+              "status": "unexpected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 26,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2842,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:13:45.749Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "904fa23da2528066cfcc-be152a323d90253ee9f6",
+          "file": "map-ui.spec.ts",
+          "line": 71,
+          "column": 1
+        },
+        {
+          "title": "MI-01 metric scale bar bottom-left, changes with zoom",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chrome",
+              "projectName": "chrome",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1290,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:11:46.787Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "msedge",
+              "projectName": "msedge",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1266,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:12:27.678Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 21,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 1,
+                  "error": {
+                    "message": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-1WTjto -juggler-pipe -silent\u001b[22m\n",
+                    "stack": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-1WTjto -juggler-pipe -silent\u001b[22m\n"
+                  },
+                  "errors": [
+                    {
+                      "message": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-1WTjto -juggler-pipe -silent\u001b[22m\n"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:12:42.419Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\KULIAH\\SIP Lanjut\\WebGIS 1.0\\frontend\\test-results\\map-ui-MI-01-metric-scale-bar-bottom-left-changes-with-zoom-firefox\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "D:\\KULIAH\\SIP Lanjut\\WebGIS 1.0\\frontend\\test-results\\map-ui-MI-01-metric-scale-bar-bottom-left-changes-with-zoom-firefox\\trace.zip"
+                    }
+                  ]
+                }
+              ],
+              "status": "unexpected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 26,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2431,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:13:48.593Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "904fa23da2528066cfcc-3318968192aa9c497841",
+          "file": "map-ui.spec.ts",
+          "line": 89,
+          "column": 1
+        },
+        {
+          "title": "MI-02 cursor lat/lon with 5 decimals follows the mouse",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chrome",
+              "projectName": "chrome",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1060,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:11:48.080Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "msedge",
+              "projectName": "msedge",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1146,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:12:28.947Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 22,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 0,
+                  "error": {
+                    "message": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-8D5MnT -juggler-pipe -silent\u001b[22m\n",
+                    "stack": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-8D5MnT -juggler-pipe -silent\u001b[22m\n"
+                  },
+                  "errors": [
+                    {
+                      "message": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-8D5MnT -juggler-pipe -silent\u001b[22m\n"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:12:42.764Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\KULIAH\\SIP Lanjut\\WebGIS 1.0\\frontend\\test-results\\map-ui-MI-02-cursor-lat-lo-6ea1e--decimals-follows-the-mouse-firefox\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "D:\\KULIAH\\SIP Lanjut\\WebGIS 1.0\\frontend\\test-results\\map-ui-MI-02-cursor-lat-lo-6ea1e--decimals-follows-the-mouse-firefox\\trace.zip"
+                    }
+                  ]
+                }
+              ],
+              "status": "unexpected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 26,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2012,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:13:51.026Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "904fa23da2528066cfcc-03807abcd280cd39f2ee",
+          "file": "map-ui.spec.ts",
+          "line": 101,
+          "column": 1
+        },
+        {
+          "title": "MI-04 zoom (1 decimal) and the active basemap in the info bar",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chrome",
+              "projectName": "chrome",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1098,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:11:49.141Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "msedge",
+              "projectName": "msedge",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1147,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:12:30.095Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 23,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 1,
+                  "error": {
+                    "message": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-oJAtoX -juggler-pipe -silent\u001b[22m\n",
+                    "stack": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-oJAtoX -juggler-pipe -silent\u001b[22m\n"
+                  },
+                  "errors": [
+                    {
+                      "message": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-oJAtoX -juggler-pipe -silent\u001b[22m\n"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:12:43.113Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\KULIAH\\SIP Lanjut\\WebGIS 1.0\\frontend\\test-results\\map-ui-MI-04-zoom-1-decima-1fff0-ive-basemap-in-the-info-bar-firefox\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "D:\\KULIAH\\SIP Lanjut\\WebGIS 1.0\\frontend\\test-results\\map-ui-MI-04-zoom-1-decima-1fff0-ive-basemap-in-the-info-bar-firefox\\trace.zip"
+                    }
+                  ]
+                }
+              ],
+              "status": "unexpected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 26,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2284,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:13:53.040Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "904fa23da2528066cfcc-dc1749aec38f915a32ac",
+          "file": "map-ui.spec.ts",
+          "line": 114,
+          "column": 1
+        },
+        {
+          "title": "MI-05 zoom, compass, fullscreen and home controls",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chrome",
+              "projectName": "chrome",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1802,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:11:50.242Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "msedge",
+              "projectName": "msedge",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2118,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:12:31.244Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 24,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 1,
+                  "error": {
+                    "message": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-0nx4Ze -juggler-pipe -silent\u001b[22m\n",
+                    "stack": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-0nx4Ze -juggler-pipe -silent\u001b[22m\n"
+                  },
+                  "errors": [
+                    {
+                      "message": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-0nx4Ze -juggler-pipe -silent\u001b[22m\n"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:12:43.471Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\KULIAH\\SIP Lanjut\\WebGIS 1.0\\frontend\\test-results\\map-ui-MI-05-zoom-compass-fullscreen-and-home-controls-firefox\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "D:\\KULIAH\\SIP Lanjut\\WebGIS 1.0\\frontend\\test-results\\map-ui-MI-05-zoom-compass-fullscreen-and-home-controls-firefox\\trace.zip"
+                    }
+                  ]
+                }
+              ],
+              "status": "unexpected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 26,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3488,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:13:55.326Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "904fa23da2528066cfcc-87d5baab950b34d6853f",
+          "file": "map-ui.spec.ts",
+          "line": 123,
+          "column": 1
+        },
+        {
+          "title": "MI-08 info bar shows the data resolution and CRS",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chrome",
+              "projectName": "chrome",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1203,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:11:52.047Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "msedge",
+              "projectName": "msedge",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1143,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:12:33.364Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox",
+              "projectName": "firefox",
+              "results": [
+                {
+                  "workerIndex": 25,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 0,
+                  "error": {
+                    "message": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-rDTyxU -juggler-pipe -silent\u001b[22m\n",
+                    "stack": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-rDTyxU -juggler-pipe -silent\u001b[22m\n"
+                  },
+                  "errors": [
+                    {
+                      "message": "Error: browserType.launch: spawn UNKNOWN\nCall log:\n\u001b[2m  - <launching> C:\\Users\\aghna milla\\AppData\\Local\\ms-playwright\\firefox-1586\\firefox\\firefox.exe -no-remote -headless -profile C:\\Users\\AGHNAM~1\\AppData\\Local\\Temp\\playwright_firefoxdev_profile-rDTyxU -juggler-pipe -silent\u001b[22m\n"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:12:43.818Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "D:\\KULIAH\\SIP Lanjut\\WebGIS 1.0\\frontend\\test-results\\map-ui-MI-08-info-bar-shows-the-data-resolution-and-CRS-firefox\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "D:\\KULIAH\\SIP Lanjut\\WebGIS 1.0\\frontend\\test-results\\map-ui-MI-08-info-bar-shows-the-data-resolution-and-CRS-firefox\\trace.zip"
+                    }
+                  ]
+                }
+              ],
+              "status": "unexpected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 26,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2157,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-15T17:13:58.816Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "904fa23da2528066cfcc-41f0fbc1dbd748bb0fbb",
+          "file": "map-ui.spec.ts",
+          "line": 136,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-15T17:11:13.054Z",
+    "duration": 168386.576,
+    "expected": 72,
+    "skipped": 0,
+    "unexpected": 24,
+    "flaky": 0
+  }
+}
